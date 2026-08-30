@@ -44,11 +44,7 @@ Local Project
  Amazon S3
      ↓
  Static Website
-```
-## SCreenshot
-
-![Uploading image.png…]()
-
+``
 
 ## 🎯 What I Learned
 
